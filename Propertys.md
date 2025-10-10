@@ -213,6 +213,8 @@ display: block; /* Elemento como bloque */
 display: inline; /* Elemento en línea */
 display: inline-block; /* Elemento en línea con características de bloque */
 display: flex; /* Contenedor flexible */
+display: grid; /* Contenedor de cuadrícula */
+display: none; /* El elemento no se muestra */
 ```
 
 ## Opacity
@@ -372,3 +374,84 @@ Define el espacio entre los elementos hijos dentro de un contenedor flexible (`d
 ```css
 gap: 10px; /* Espacio de 10px entre filas y columnas */
 gap: 10px 20px; /* Espacio de 10px entre filas y 20px entre columnas */
+```
+
+## Border-radius
+
+Define el radio de las esquinas de un elemento, permitiendo crear bordes redondeados. Puedes especificar un valor único para todas las esquinas o valores separados para cada esquina (top-left, top-right, bottom-right, bottom-left).
+
+```css
+border-radius: 10px; /* Bordes redondeados con un radio de 10px en todas las esquinas */
+border-radius: 10px 20px; /* Bordes redondeados con un radio de 10px en las esquinas superiores y 20px en las inferiores */
+border-radius: 10px 20px 30px 40px; /* Bordes redondeados con radios específicos para cada esquina (top-left, top-right, bottom-right, bottom-left) */
+border-radius: 50%; /* Crea un círculo o elipse si el ancho y alto son iguales */
+```
+
+## grid-template-columns
+
+Define la estructura de las columnas en un contenedor de cuadrícula (`display: grid`). Puedes especificar el tamaño de cada columna utilizando unidades absolutas (px, %, etc.) o relativas (fr, auto).
+
+```css
+grid-template-columns: 100px 200px 100px; /* Tres columnas con tamaños específicos */
+grid-template-columns: 1fr 2fr 1fr; /* Tres columnas con proporciones relativas */
+grid-template-columns: repeat(3, 1fr); /* Tres columnas con el mismo tamaño */
+grid-template-columns: auto auto auto; /* Tres columnas que se ajustan al contenido */
+```
+
+## grid-template-rows
+
+Define la estructura de las filas en un contenedor de cuadrícula (`display: grid`). Puedes especificar el tamaño de cada fila utilizando unidades absolutas (px, %, etc.) o relativas (fr, auto).
+
+```css
+grid-template-rows: 100px 200px 100px; /* Tres filas con tamaños específicos */
+grid-template-rows: 1fr 2fr 1fr; /* Tres filas con proporciones relativas */
+grid-template-rows: repeat(3, 1fr); /* Tres filas con el mismo tamaño */
+grid-template-rows: auto auto auto; /* Tres filas que se ajustan al contenido */
+```
+
+## grid-auto-rows
+
+Define el tamaño de las filas que se crean automáticamente en un contenedor de cuadrícula (`display: grid`) cuando se agregan más elementos de los que caben en las filas definidas por `grid-template-rows`. Puedes especificar el tamaño utilizando unidades absolutas (px, %, etc.) o relativas (fr, auto).
+
+```css
+grid-auto-rows: 100px; /* Todas las filas automáticas tendrán una altura de 100px */
+grid-auto-rows: 1fr; /* Todas las filas automáticas ocuparán el mismo espacio disponible */
+grid-auto-rows: auto; /* Todas las filas automáticas se ajustarán al contenido */
+```
+
+## grid-column-gap y grid-row-gap
+
+Define el espacio entre las columnas y filas en un contenedor de cuadrícula (`display: grid`). Puedes especificar valores separados para el espacio entre columnas y filas.
+
+```css
+grid-column-gap: 20px; /* Espacio de 20px entre columnas */
+grid-row-gap: 10px; /* Espacio de 10px entre filas */
+grid-column-gap: 20px; /* Espacio de 20px entre columnas */
+grid-row-gap: 10px; /* Espacio de 10px entre filas */
+```
+
+## grid-column-start - grid-column-end
+
+Define la línea de inicio de una columna para un elemento dentro de un contenedor de cuadrícula (`display: grid`). Puedes especificar el número de línea o usar palabras clave como `span` para indicar cuántas columnas debe abarcar el elemento.
+
+```css
+grid-column-start: 1; /* El elemento comienza en la primera línea de columna */
+grid-column-end: 3; /* El elemento termina en la tercera línea de columna */
+grid-column-start: span 2; /* El elemento abarca dos columnas */
+grid-column-end: span 2; /* El elemento abarca dos columnas */
+```
+
+## grid-template-areas y grid-area
+
+Define áreas nombradas dentro de un contenedor de cuadrícula (`display: grid`) y asigna elementos a esas áreas. Esto facilita la organización y el diseño de la cuadrícula.
+
+```css
+grid-template-areas: 
+  "header header header"
+  "sidebar content content"
+  "footer footer footer"; /* Define áreas nombradas en la cuadrícula */
+grid-area: header; /* Asigna un elemento al área "header" */
+grid-area: sidebar; /* Asigna un elemento al área "sidebar" */
+grid-area: content; /* Asigna un elemento al área "content" */
+grid-area: footer; /* Asigna un elemento al área "footer" */
+```

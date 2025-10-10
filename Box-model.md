@@ -301,3 +301,28 @@ Flexbox es un modelo de diseño en CSS que facilita la distribución y alineaci�
   <div class="child">3</div>
 </div>
 ```
+
+## Uso de Grid
+
+CSS Grid es un sistema de diseño bidimensional que permite crear layouts complejos de manera sencilla y eficiente. A diferencia de Flexbox, que es unidimensional (trabaja en una sola dirección a la vez), Grid permite trabajar tanto en filas como en columnas simultáneamente.
+
+Grid se diferencia de Flexbox en que está diseñado para manejar tanto filas como columnas, lo que lo hace ideal para crear layouts más complejos y estructurados. Mientras que Flexbox es excelente para alinear elementos en una sola dimensión (ya sea horizontal o vertical), Grid permite definir áreas específicas en una cuadrícula, facilitando la creación de diseños más elaborados.
+
+Grid nos ayuda a crear estructuras de diseño más complejas y controladas, facilitando la alineación y distribución de los elementos en una cuadrícula, un ejemplo popular hoy en día son los bentoGrids, los cuales permiten organizar contenido en una cuadrícula visualmente atractiva y funcional.
+
+Los elementos pueden tener un tamaño fijo o adaptativo, y se pueden posicionar en cualquier celda de la cuadrícula, lo que ofrece una gran flexibilidad para diseñar interfaces de usuario.
+
+Se recomiendo usar fracciones (fr) para definir el tamaño de las filas y columnas, ya que permiten distribuir el espacio disponible de manera proporcional entre los elementos de la cuadrícula.
+
+### Propiedades principales de CSS Grid
+
+- `display: grid;`: Define un contenedor de cuadrícula (grid).
+- `grid-template-columns`: Define el número y tamaño de las columnas en la cuadrícula.
+- `grid-template-rows`: Define el número y tamaño de las filas en la cuadrícula.
+- `grid-gap` o `gap`: Define el espacio entre filas y columnas.
+- `grid-column`: Define en qué columna(s) se posiciona un elemento.
+- `grid-row`: Define en qué fila(s) se posiciona un elemento.
+- `justify-items`: Alinea los elementos dentro de sus celdas a lo largo del eje horizontal.
+- `align-items`: Alinea los elementos dentro de sus celdas a lo largo del eje vertical.
+- `justify-content`: Alinea todo el grid dentro del contenedor a lo largo del eje horizontal.
+- `align-content`: Alinea todo el grid dentro del contenedor a lo largo del eje vertical.
